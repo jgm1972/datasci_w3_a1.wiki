@@ -31,4 +31,19 @@ For each variable, I created a histogram and used brushing and linking to look f
 Unfortunately, GeoDa does not allow me to change the color or shape of the highlighted points on the map.  The unselected events are dimmed by default.  This makes it difficult to determine if an area has a high densiy of overlapping dimmed events, or a few selected events 
 
 All bicycle accidents in seattle
+
 ![](https://raw.githubusercontent.com/jgm1972/datasci_w3_a1/b1d88d9a53464463c3ffa7d0fe0f4b0baa0879ba/all_accidents.png)
+
+Serious injuries
+
+![](https://raw.githubusercontent.com/jgm1972/datasci_w3_a1/b1d88d9a53464463c3ffa7d0fe0f4b0baa0879ba/serious_injuries.png)
+
+Accidents at Blocks showed no correlation to Light type or serious injuries
+
+![](https://raw.githubusercontent.com/jgm1972/datasci_w3_a1/b1d88d9a53464463c3ffa7d0fe0f4b0baa0879ba/blocks.png)
+
+Accidents at Dark, with street lights also showed no correlation to serious injuries or address type
+
+![](https://raw.githubusercontent.com/jgm1972/datasci_w3_a1/b1d88d9a53464463c3ffa7d0fe0f4b0baa0879ba/light_conditions.png)
+
+Neither address type, light condition, nor seroius injury had an obvious pattern in the map.
