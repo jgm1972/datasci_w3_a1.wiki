@@ -44,6 +44,6 @@ Accidents at Blocks showed no correlation to Light type or serious injuries
 
 Accidents at Dark, with street lights also showed no correlation to serious injuries or address type
 
-![](https://raw.githubusercontent.com/jgm1972/datasci_w3_a1/b1d88d9a53464463c3ffa7d0fe0f4b0baa0879ba/light_conditions.png)
+![](https://raw.githubusercontent.com/jgm1972/datasci_w3_a1/b1d88d9a53464463c3ffa7d0fe0f4b0baa0879ba/light_condition.png)
 
 Neither address type, light condition, nor seroius injury had an obvious pattern in the map.
